@@ -418,7 +418,7 @@ class CamAppWindow(QtWidgets.QMainWindow):
     def set_exposure_time(self):
         val = self.doubleSpinBox_exposure_time.value()
         self.main_signals.set_exposure_time.emit(val)
-        self.requeset_cam_values()
+        #self.requeset_cam_values()
 
     def requeset_cam_values(self):
         self.main_signals.get_cam_info.emit()

@@ -97,7 +97,7 @@ class CamApp():
 
     def set_exposure_time(self, val: float):
         self.exposure_time = val
-        thread = threading.Thread(target=self._thread_set_exposure_time, 
+        thread = threading.Thread(target=self._thread_set_exposure_time,
                                   args=(val,))
         thread.start()
 
