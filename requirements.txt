@@ -1,0 +1,11 @@
+# GUI
+PyQt5>=5.15.11
+pyqtgraph>=0.14.0
+
+# Numerics / data
+numpy>=2.5.5
+scipy>=1.18.1
+h5py>=3.16.0
+
+# Basler camera SDK bindings
+pypylon>=26.10
